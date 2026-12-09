@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.letagentflow/agent-flow",
+  "title": "Agent Flow",
+  "description": "Pay-per-call gateway: search, scraping, social, SEO and media APIs from one prepaid wallet.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://letagentflow.com/mcp"
+    }
+  ]
+}
