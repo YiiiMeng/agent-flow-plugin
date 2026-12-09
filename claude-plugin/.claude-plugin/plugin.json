@@ -1,0 +1,14 @@
+{
+  "name": "agent-flow",
+  "version": "1.0.0",
+  "description": "Connect to the Agent Flow hosted MCP gateway (letagentflow.com) for pay-per-use web, enrichment, SEO, social, market, and media APIs.",
+  "author": {
+    "name": "Agent Flow",
+    "url": "https://letagentflow.com"
+  },
+  "homepage": "https://letagentflow.com",
+  "repository": "https://github.com/YiiiMeng/agent-flow-plugin",
+  "privacyPolicyUrl": "https://letagentflow.com/privacy",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}
