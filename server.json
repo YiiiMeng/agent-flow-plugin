@@ -3,7 +3,20 @@
   "name": "com.letagentflow/agent-flow",
   "title": "Agent Flow",
   "description": "Pay-per-call gateway: search, scraping, social, SEO and media APIs from one prepaid wallet.",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "websiteUrl": "https://letagentflow.com",
+  "icons": [
+    {
+      "src": "https://letagentflow.com/app-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/YiiiMeng/agent-flow-plugin/main/assets/logo-400.png",
+      "mimeType": "image/png",
+      "sizes": ["400x400"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
