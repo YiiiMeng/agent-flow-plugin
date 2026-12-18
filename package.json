@@ -1,0 +1,12 @@
+{
+  "name": "@yiiimeng/agent-flow",
+  "version": "1.0.1",
+  "description": "Discover and run priced API endpoints — web search and scraping, people and company enrichment, SEO data, social platforms, market data, and media generation — through one prepaid balance.",
+  "license": "MIT",
+  "author": "Agent Flow",
+  "homepage": "https://letagentflow.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YiiiMeng/agent-flow-plugin.git"
+  }
+}

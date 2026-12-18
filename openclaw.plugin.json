@@ -1,0 +1,30 @@
+{
+  "id": "agent-flow",
+  "name": "Agent Flow",
+  "version": "1.0.1",
+  "description": "Discover and run priced API endpoints — web search and scraping, people and company enrichment, SEO data, social platforms, market data, and media generation — through one prepaid balance.",
+  "categories": [
+    "integrations"
+  ],
+  "recommendedPrompts": [
+    "Find the cheapest endpoint to search recent web articles and show me its price.",
+    "Search for SEO keyword and domain traffic endpoints on Agent Flow.",
+    "Check my Agent Flow wallet balance and recent 7-day usage."
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "skills": [
+    "./skills"
+  ],
+  "mcpServers": {
+    "agent-flow": {
+      "url": "https://letagentflow.com/mcp",
+      "description": "Sign in to your Agent Flow account from the plugin's page in OpenClaw Control UI (Settings, Plugins, Agent Flow, Sign in) or with `openclaw mcp login agent-flow`. Discovery and inspection are free; paid runs spend from your prepaid balance with built-in auto-approve thresholds and $0 settlement on failed calls.",
+      "auth": "oauth",
+      "transport": "streamable-http"
+    }
+  }
+}

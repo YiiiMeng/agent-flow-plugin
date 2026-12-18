@@ -1,0 +1,30 @@
+{
+  "name": "agent-flow",
+  "version": "1.0.1",
+  "description": "Discover and run priced API endpoints — web search and scraping, people and company enrichment, SEO data, social platforms, market data, and media generation — through one prepaid balance.",
+  "author": {
+    "name": "Agent Flow",
+    "url": "https://letagentflow.com"
+  },
+  "homepage": "https://letagentflow.com",
+  "repository": "https://github.com/YiiiMeng/agent-flow-plugin",
+  "license": "MIT",
+  "keywords": [
+    "agent-flow",
+    "data",
+    "scraping",
+    "enrichment",
+    "search",
+    "seo",
+    "api",
+    "mcp"
+  ],
+  "skills": "./skills",
+  "mcpServers": {
+    "agent-flow": {
+      "type": "http",
+      "url": "https://letagentflow.com/mcp",
+      "auth": "oauth"
+    }
+  }
+}
