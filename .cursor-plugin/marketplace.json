@@ -1,0 +1,39 @@
+{
+  "name": "agent-flow",
+  "owner": {
+    "name": "Agent Flow",
+    "email": "support@letagentflow.com"
+  },
+  "metadata": {
+    "description": "Official Agent Flow plugin — discover and run priced API endpoints through one prepaid balance.",
+    "version": "1.0.1"
+  },
+  "plugins": [
+    {
+      "name": "agent-flow",
+      "source": ".",
+      "description": "Discover and run priced API endpoints — web search and scraping, people and company enrichment, SEO data, social platforms, market data, and media generation — through one prepaid balance.",
+      "version": "1.0.1",
+      "author": {
+        "name": "Agent Flow"
+      },
+      "homepage": "https://letagentflow.com",
+      "repository": "https://github.com/YiiiMeng/agent-flow-plugin",
+      "license": "MIT",
+      "logo": "assets/logo-400.png",
+      "category": "data",
+      "keywords": [
+        "agent-flow",
+        "data",
+        "scraping",
+        "enrichment",
+        "search",
+        "seo",
+        "api",
+        "mcp"
+      ],
+      "skills": "skills",
+      "mcpServers": "mcp.json"
+    }
+  ]
+}

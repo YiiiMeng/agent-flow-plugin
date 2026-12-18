@@ -1,17 +1,29 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "agent-flow",
   "displayName": "Agent Flow",
-  "version": "1.0.0",
-  "description": "Connects to the Agent Flow hosted MCP gateway (letagentflow.com): a catalog of priced API endpoints for web search and scraping, people and company enrichment, SEO data, social platforms, market data, and media generation — paid from one prepaid balance.",
+  "version": "1.0.1",
+  "description": "Discover and run priced API endpoints — web search and scraping, people and company enrichment, SEO data, social platforms, market data, and media generation — through one prepaid balance.",
   "author": {
     "name": "Agent Flow",
     "url": "https://letagentflow.com"
   },
   "homepage": "https://letagentflow.com",
   "repository": "https://github.com/YiiiMeng/agent-flow-plugin",
-  "logo": "assets/logo.svg",
+  "license": "MIT",
+  "logo": "assets/logo-400.png",
+  "keywords": [
+    "agent-flow",
+    "data",
+    "scraping",
+    "enrichment",
+    "search",
+    "seo",
+    "api",
+    "mcp"
+  ],
   "suggestedPrompts": [
-    "Find the cheapest endpoint to look up a work email and show me its price",
+    "Find the cheapest endpoint to search recent web articles and show me its price",
     "Search for SEO keyword and domain traffic endpoints on Agent Flow",
     "What is my Agent Flow wallet balance and recent usage?"
   ]
